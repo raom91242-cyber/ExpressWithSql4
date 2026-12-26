@@ -1,7 +1,8 @@
 const express = require('express');
 const db = require('./utils/db_connection');
 const studentRoute = require('./routes/studentRoutes');
-require('./models/student');
+const departmentRoute = require('./routes/departmentRoutes');
+require('./models');
 
 const app = express();
 
@@ -9,6 +10,7 @@ const app = express();
 app.use(express.json());
 
 app.use('/student', studentRoute);
+app.use('/department', departmentRoute);
 
 const startServer = async () => {
     try {

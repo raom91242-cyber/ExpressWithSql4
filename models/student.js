@@ -23,6 +23,11 @@ const student = sequelize.define('students', {
     age: {
         type: DataTypes.INTEGER,
         allowNull: false
+    },
+
+    departmentId: {
+        type: DataTypes.INTEGER,
+        allowNull: false
     }
 }, {
     timestamps: false
